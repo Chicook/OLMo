@@ -14,7 +14,6 @@ pip-wheel-metadata/
 .python-version
 .idea
 .venv/
-.vscode/
 /*.iml
 pyrightconfig.json
 .ruff.toml
@@ -56,3 +55,5 @@ site/
 /wandb/
 /scratch/
 core
+config.bat
+node_modules
